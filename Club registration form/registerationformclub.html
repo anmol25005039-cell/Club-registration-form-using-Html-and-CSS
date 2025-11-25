@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>College Club Registration Form</title>
+</head>
+<body>
+    <h1>College Club Registration Form</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+        
+        <!-- Roll Number -->
+        <label for="rollnumber">Roll Number:</label>
+        <input type="text" id="rollnumber" name="rollnumber" placeholder="Enter your roll number" required>
+        <br><br>
+        
+        <!-- Department -->
+        <label for="department">Department:</label>
+        <input type="text" id="department" name="department" placeholder="Your department" required>
+        <br><br>
+        
+        <!-- Year of Study -->
+        <label for="year">Year of Study:</label>
+        <select id="year" name="year" required>
+            <option value="">Select year</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="3rd">3rd Year</option>
+            <option value="4th">4th Year</option>
+        </select>
+        <br><br>
+        
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" id="gender_male" name="gender" value="Male" required>
+        <label for="gender_male">Male</label>
+        <input type="radio" id="gender_female" name="gender" value="Female">
+        <label for="gender_female">Female</label>
+        <input type="radio" id="gender_other" name="gender" value="Other">
+        <label for="gender_other">Other</label>
+        <br><br>
+        
+        <!-- Clubs interested in joining -->
+        <label>Clubs Interested In Joining:</label><br>
+        <input type="checkbox" id="club_mun" name="clubs[]" value="MUN">
+        <label for="club_mun">Model United Nations (MUN)</label><br>
+        <input type="checkbox" id="club_coding" name="clubs[]" value="Coding">
+        <label for="club_coding">Coding Club</label><br>
+        <input type="checkbox" id="club_sports" name="clubs[]" value="Sports">
+        <label for="club_sports">Sports Club</label><br>
+        <input type="checkbox" id="club_cultural" name="clubs[]" value="Cultural">
+        <label for="club_cultural">Cultural Club</label><br>
+        <input type="checkbox" id="club_photography" name="clubs[]" value="Photography">
+        <label for="club_photography">Photography Club</label><br>
+        <input type="checkbox" id="club_literary" name="clubs[]" value="Literary">
+        <label for="club_literary">Literary Club</label><br>
+        <br>
+        
+        <!-- Email Address -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+        <br><br>
+        
+        <!-- Contact Number -->
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" required>
+        <br><br>
+        
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+        
+        <!-- Profile Photo Upload -->
+        <label for="photo">Upload Profile Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*" required>
+        <br><br>
+        
+        <!-- Short Description/Reason -->
+        <label for="reason">Short Description or Reason for Joining:</label><br>
+        <textarea id="reason" name="reason" rows="4" cols="50" placeholder="Tell us why you want to join" required></textarea>
+        <br><br>
+        
+        <!-- Submit and Reset Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
